@@ -1,10 +1,8 @@
 CREATE OR REFRESH STREAMING TABLE dailycabs.bronze.trips
 TBLPROPERTIES (
     "comment" = "streaming ingestion of raw data",
-    "quality" = "bronze",
     "layer" = "bronze",
     "format" = "csv",
-    "delta.columnMapping.mode" = "name",
     "deltaEnableChangeDataFeed" = "true",
     "delta.autoOptimize.optimizeWrite" = "true",
     "delta.autoOptimize.autoCompact" = "true"
